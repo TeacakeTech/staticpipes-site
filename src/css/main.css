@@ -1,0 +1,144 @@
+:root {
+    --main-background-colour: #ddd;
+    --highlight-background-colour: #bbb;
+    --text-colour: black;
+    --page-background-colour: white;
+    --link-colour: #086b88;
+    --link-hover-focus-colour: #05475b;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --main-background-colour: #333;
+        --highlight-background-colour: #666;
+        --text-colour: #fff;
+        --page-background-colour: #000;
+        --link-colour: #ccf2fd;
+        --link-hover-focus-colour: #8db6c3;
+    }
+}
+
+:root, html, body {
+    padding: 0;
+    margin: 0;
+    font-family: arial, sans-serif;
+    color-scheme: light dark;
+    color: var(--text-colour);
+    background-color: var(--page--background);
+}
+
+a, a:visited {
+  color: var(--link-colour);
+}
+a:hover, a:focus {
+  color: var(--link-hover-focus-colour);
+}
+
+header {
+    margin: 0;
+    background-color:  var(--main-background-colour);
+    background: linear-gradient(var(--highlight-background-colour), var(--main-background-colour));
+    h1, h2 {
+        text-align: center;
+        margin: 0;
+        padding: 5px 0;
+    }
+    h1 {
+        font-size: 2rem;
+        a {
+            text-decoration: none;
+            color: var(--text-colour) !important;
+        }
+        a:hover, a:focus {
+            text-decoration: underline;
+            color: var(--text-colour) !important;
+        }
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+    padding: 10px 0;
+    .logo {
+        text-align: center;
+        img {
+            width: 50px;
+            height: 50px;
+        }
+    }
+
+}
+
+#body {
+    margin: 20px 0;
+}
+
+.content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 5px;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+.details_blogs {
+    .time {
+        font-style: italic;
+    }
+}
+
+
+.list_blog_item {
+    margin: 10px 0;
+    .meta {
+        margin: 10px 0 0 0;
+        font-style: italic;
+        font-size: 0.8rem;
+    }
+}
+
+.miniCalendar {
+    float: left;
+    width: 70px;
+    position: relative;
+    border: 5px solid var(--text-colour);
+    border-radius: 5px;
+    text-align: center;
+    margin: 0 5px 5px 0;
+    a {
+        text-decoration: none;
+    }
+    .datePart {
+        background-color: var(--text-colour);
+        color: var(--page-background-colour);
+        .startDay {
+            font-size: 1.1rem;
+        }
+        .startDate {
+            font-size: 1.5rem;
+        }
+        .startMonthYear {
+            font-size: 1.1rem;
+        }
+    }
+    .timePart{
+        background-color: var(--page-background-colour);
+        .startTime {
+            font-size: 1.1rem;
+            color: var(--text-colour)
+        }
+    }
+}
+
+ul.text_list li {
+    padding: 5px 0;
+}
+
+footer {
+    border-top: var(--main-background-colour) solid 3px;
+    margin: 100px 0 20px 0;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    text-align: center;
+}
+

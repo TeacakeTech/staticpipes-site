@@ -1,0 +1,29 @@
+<div class="list_blog_item">
+    <time datetime="{{ blog.get_data().get("published_at").get("value_iso") }}" class="miniCalendar">
+        <a href="/blogs/{{ blog.get_id() }}/">
+            <div class="datePart">
+                <div class="startDay">{{ blog.get_data().get("published_at").get("value_iso")  |date_format("%a") }}</div>
+                <div class="startDate">{{ blog.get_data().get("published_at").get("value_iso")  |date_format("%d") }}</div>
+                <div class="startMonthYear">{{ blog.get_data().get("published_at").get("value_iso") |date_format("%b %y") }}</div>
+            </div>
+        </a>
+    </time>
+
+    <h4>
+        <a href="/blogs/{{ blog.get_id() }}/">
+            {{ blog.get_data().get("title").get("value") }}
+        </a>
+    </h4>
+
+    <p>{{ blog.get_data().get("description").get("value") }}</p>
+
+    <div style="clear: both;"></div>
+
+    <div class="meta">
+        Published <time datetime="{{ blog.get_data().get("published_at").get("value_iso") }}">
+            {{ blog.get_data().get("published_at").get("value_iso")  |date_format("%a %d %b %Y") }}
+        </time>
+    </div>
+
+</div>
+

@@ -1,0 +1,49 @@
+{% extends "_templates/base.html" %}
+
+{% block title %}Welcome{% endblock %}
+{% block og_title %}Welcome{% endblock %}
+
+{% block content %}
+
+  <p>Most static website generators have technologies, conventions and source code layout requirements that you have to follow.</p>
+
+  <p>Instead this is a framework and a collection of pipes and processes to build a website from your source files. Use only the pipes and processes you want and configure them as you need.</p>
+
+  <p>If you are a Python programmer and need something different, then write a Python class that extends our base class and write what you need.</p>
+
+  <p>Finally, when your site is built we will check the output for you - after all you check your code with all kinds of linters, so why not check your static website too?</p>
+
+  <h3>Links</h3>
+
+  <ul class="text_list">
+    <li><a href="https://docs.staticpipes.teacaketech.scot/latest/getting_started/">Getting Started</a></li>
+    <li><a href="https://docs.staticpipes.teacaketech.scot/latest/">Docs - latest</a></li>
+    <li><a href="https://pypi.org/project/staticpipes/">On PyPi</a></li>
+    <li><a href="https://github.com/TeacakeTech/staticpipes-core/tree/main">Source code</a></li>
+  </ul>
+
+  <h3>Selected Open Source examples of use</h3>
+
+  <ul class="text_list">
+    <li>This website (<a href="https://github.com/TeacakeTech/staticpipes-site">Code</a>)</li>
+    <li>Our docs (<a href="https://github.com/TeacakeTech/staticpipes-core">Code</a> - see "docs" directory and "docs.py" file, <a href="https://docs.staticpipes.teacaketech.scot/latest/">Website</a>)</li>
+  </ul>
+
+  <h3>Also used for</h3>
+
+  <p>It's creators, Teacake Tech, use it for the following closed source projects:</p>
+
+  <ul class="text_list">
+    <li><a href="https://www.teacaketech.scot/">their own website</a></li>
+    <li><a href="https://www.secondguessing.net/">Second Guessing, a simple web game</a></li>
+    <li><a href="https://virtuallyattend.teacaketech.scot/fosdem/2026/">A FOSDEM session viewer</a></li>
+  </ul>
+
+  <h3>Blogs</h3>
+
+  {% for blog in blogs_sorted %}
+      {% include "_templates/list_blog_item.html" %}
+  {% endfor %}
+
+{% endblock %}
+

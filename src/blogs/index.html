@@ -1,0 +1,19 @@
+{% extends "_templates/base.html" %}
+
+{% block title %}Blog{% endblock %}
+{% block og_title %}Blog{% endblock %}
+{% block og_description %}Our Blog{% endblock %}
+
+
+{% block content %}
+
+    <h3>Blog</h3>
+
+    {% for blog in blogs_sorted %}
+        {% include "_templates/list_blog_item.html" %}
+    {% endfor %}
+
+
+{% endblock %}
+
+

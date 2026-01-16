@@ -1,0 +1,31 @@
+{% extends "_templates/base.html" %}
+
+{% block title %}{{ blog.title.value }}{% endblock %}
+{% block og_title %}{{ blog.title.value }}{% endblock %}
+{% block og_description %}{{ blog.description.value }}{% endblock %}
+
+{% block content %}
+    <div class="details_blogs">
+
+        <h3>{{ blog.title.value }}</h3>
+
+        <time datetime="{{ blog.get("published_at").get("value_iso") }}" class="miniCalendar">
+            <div class="datePart">
+                <div class="startDay">{{ blog.get("published_at").get("value_iso")  |date_format("%a") }}</div>
+                <div class="startDate">{{ blog.get("published_at").get("value_iso")  |date_format("%d") }}</div>
+                <div class="startMonthYear">{{ blog.get("published_at").get("value_iso") |date_format("%b %y") }}</div>
+            </div>
+        </time>
+
+        <div>
+            {{ blog.content.value | render_markdown | safe }}
+        </div>
+
+        <div class="time">
+            Published {{ blog.published_at.value_iso|date_format("%l:%M%p %a %e %b %Y")  }}
+        </div>
+
+    </div>
+
+
+{% endblock %}
