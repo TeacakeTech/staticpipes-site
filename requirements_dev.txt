@@ -13,10 +13,8 @@ black==25.1.0
     # via -r requirements_dev.in
 click==8.2.1
     # via black
-datatig==0.8.0
-    # via
-    #   -r requirements.txt
-    #   staticpipes-datatig
+datatig @ git+https://github.com/DataTig/DataTig.git@theattic
+    # via -r requirements.txt
 dateparser==1.2.1
     # via
     #   -r requirements.txt
@@ -82,7 +80,6 @@ python-dateutil==2.9.0.post0
 pytz==2025.2
     # via
     #   -r requirements.txt
-    #   datatig
     #   dateparser
 pyyaml==6.0.2
     # via
@@ -115,13 +112,10 @@ six==1.17.0
     # via
     #   -r requirements.txt
     #   python-dateutil
-staticpipes[allbuild,dev]==0.6.0
+staticpipes[allbuild,dev] @ git+https://github.com/TeacakeTech/staticpipes-core.git@theattic2
     # via
     #   -r requirements.txt
     #   -r requirements_dev.in
-    #   staticpipes-datatig
-staticpipes-datatig @ git+https://github.com/StaticPipes/StaticPipes-DataTig.git@7dc9a28b04580386e8c26a00099592bf4138dd3c
-    # via -r requirements.txt
 tzlocal==5.3.1
     # via
     #   -r requirements.txt
