@@ -81,15 +81,15 @@ class PipeRSSAndAtomFeed(BasePipe):
 
         fg_rss = copy.deepcopy(fg)
         fg_rss.link(href="https://staticpipes.teacaketech.scot/feed.rss", rel="self")
-        self.build_directory.write("/", "feed.rss", fg_rss.rss_str(pretty=True))
+        self._build_directory.write("/", "feed.rss", fg_rss.rss_str(pretty=True))
 
         fg_atom = copy.deepcopy(fg)
         fg_atom.link(href="https://staticpipes.teacaketech.scot/feed.atom", rel="self")
-        self.build_directory.write("/", "feed.atom", fg_atom.atom_str(pretty=True))
+        self._build_directory.write("/", "feed.atom", fg_atom.atom_str(pretty=True))
 
 
 config = Config(
-    pipes=[
+    pipes_and_groups_of_pipes=[
         PipeExcludeUnderscoreDirectories(),
         PipeCopyWithVersioning(extensions=["css"], directories=["css"]),
         PipeCopyWithVersioning(directories=["images"], extensions=["png"]),

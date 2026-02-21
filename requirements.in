@@ -1,8 +1,8 @@
 datatig
-staticpipes[allbuild]>=0.6
+staticpipes[allbuild]>=0.7
 # For testing (Also change requirements_dev.in):
 # staticpipes[allbuild] @ git+https://github.com/TeacakeTech/staticpipes-core.git@c919c38cca68997e7008c136f842d9067bc04d2c
-git+https://github.com/StaticPipes/StaticPipes-DataTig.git@7dc9a28b04580386e8c26a00099592bf4138dd3c
+git+https://github.com/StaticPipes/StaticPipes-DataTig.git@0827b0c98ba9105a750bc72afd5c0f3ac2023bff
 markdown-it-py
 # Feedgen 1.0.0 has this bug: https://github.com/lkiesow/python-feedgen/issues/135
 feedgen<1
